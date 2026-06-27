@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { width: 390px; height: 844px; background: #1A0000; font-family: 'Segoe UI', Arial, sans-serif; direction: rtl; overflow: hidden; }
+  .status { background: #0D0000; padding: 14px 20px 8px; display: flex; justify-content: space-between; }
+  .status-time { color: #fff; font-size: 15px; font-weight: 700; }
+  .status-icons { color: #fff; font-size: 12px; }
+  .topbar { background: #0D0000; padding: 10px 16px; display: flex; align-items: center; gap: 10px; border-bottom: 1px solid rgba(255,0,0,0.2); }
+  .back { color: #EF9A9A; font-size: 13px; }
+  .topbar-title { color: #fff; font-size: 16px; font-weight: 700; flex: 1; text-align: center; }
+  .badge-area { display: flex; flex-direction: column; align-items: center; padding: 24px 20px 16px; gap: 12px; }
+  .risk-badge { background: #B71C1C; border-radius: 30px; padding: 12px 28px; display: flex; align-items: center; gap: 10px; }
+  .badge-emoji { font-size: 28px; }
+  .badge-label { color: #fff; font-size: 22px; font-weight: 900; }
+  .score-row { display: flex; align-items: center; gap: 12px; width: 100%; padding: 0 10px; }
+  .score-label { color: #EF9A9A; font-size: 12px; font-weight: 700; }
+  .score-bar { flex: 1; height: 10px; background: #333; border-radius: 5px; overflow: hidden; }
+  .score-fill { width: 8%; height: 100%; background: linear-gradient(to right, #F44336, #B71C1C); border-radius: 5px; }
+  .score-num { color: #F44336; font-size: 18px; font-weight: 900; }
+  .summary { margin: 0 16px; background: rgba(244,67,54,0.1); border-radius: 14px; padding: 14px; border: 1px solid rgba(244,67,54,0.3); }
+  .summary-label { color: #EF9A9A; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; text-align: right; }
+  .summary-text { color: #FFCDD2; font-size: 13px; line-height: 1.7; text-align: right; }
+  .reasons { margin: 12px 16px; display: flex; flex-direction: column; gap: 8px; }
+  .reason { background: rgba(255,255,255,0.05); border-radius: 10px; padding: 11px 14px; display: flex; align-items: center; gap: 8px; }
+  .reason-icon { font-size: 16px; }
+  .reason-text { color: #FFCDD2; font-size: 12px; flex: 1; text-align: right; }
+  .warn-box { margin: 12px 16px; background: #B71C1C; border-radius: 14px; padding: 14px; text-align: center; }
+  .warn-text { color: #fff; font-size: 14px; font-weight: 800; }
+  .actions { display: flex; gap: 10px; margin: 12px 16px; }
+  .btn-share { flex: 1; background: rgba(255,255,255,0.08); border-radius: 12px; padding: 13px; text-align: center; color: #90CAF9; font-size: 13px; font-weight: 700; }
+  .btn-new { flex: 1; background: #1565C0; border-radius: 12px; padding: 13px; text-align: center; color: #fff; font-size: 13px; font-weight: 800; }
+</style>
+</head>
+<body>
+  <div class="status">
+    <span class="status-time">9:41</span>
+    <span class="status-icons">📶 🔋</span>
+  </div>
+  <div class="topbar">
+    <span class="back">◀ חזור</span>
+    <span class="topbar-title">תוצאת ניתוח</span>
+  </div>
+  <div class="badge-area">
+    <div class="risk-badge">
+      <span class="badge-emoji">🚨</span>
+      <span class="badge-label">פישינג זוהה!</span>
+    </div>
+    <div class="score-row">
+      <span class="score-label">ציון בטיחות</span>
+      <div class="score-bar"><div class="score-fill"></div></div>
+      <span class="score-num">8/100</span>
+    </div>
+  </div>
+  <div class="summary">
+    <div class="summary-label">🤖 ניתוח AI</div>
+    <div class="summary-text">הודעה זו מכילה סימנים קלאסיים של פישינג — קישור לדומיין חדש, הבטחת פרס, ודחיפות מלאכותית. מומלץ לא ללחוץ.</div>
+  </div>
+  <div class="reasons">
+    <div class="reason"><span class="reason-icon">⚠️</span><span class="reason-text">דומיין נרשם לפני 3 ימים בלבד</span></div>
+    <div class="reason"><span class="reason-icon">⚠️</span><span class="reason-text">קישור HTTP לא מוצפן</span></div>
+    <div class="reason"><span class="reason-icon">⚠️</span><span class="reason-text">הבטחת פרס — סימן פישינג קלאסי</span></div>
+    <div class="reason"><span class="reason-icon">⚠️</span><span class="reason-text">VirusTotal: 14 מנועי אנטי-וירוס חסמו</span></div>
+  </div>
+  <div class="warn-box">
+    <div class="warn-text">🚫 אל תלחץ על הקישור! זוהי הונאה.</div>
+  </div>
+  <div class="actions">
+    <div class="btn-share">📤 שתף אזהרה</div>
+    <div class="btn-new">🔍 בדיקה חדשה</div>
+  </div>
+</body>
+</html>

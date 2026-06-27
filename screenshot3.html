@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { width: 390px; height: 844px; background: #F5F5F5; font-family: 'Segoe UI', Arial, sans-serif; direction: rtl; overflow: hidden; }
+  .status { background: #1A237E; padding: 14px 20px 8px; display: flex; justify-content: space-between; }
+  .status-time { color: #fff; font-size: 15px; font-weight: 700; }
+  .status-icons { color: #fff; font-size: 12px; }
+  .topbar { background: #1A237E; padding: 10px 16px 16px; }
+  .topbar-title { color: #fff; font-size: 18px; font-weight: 800; text-align: right; }
+  .clear-btn { float: left; background: rgba(255,255,255,0.15); border-radius: 20px; padding: 6px 14px; color: #FFCDD2; font-size: 12px; font-weight: 700; }
+  .list { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .card { background: #fff; border-radius: 14px; padding: 14px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
+  .card-header { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .cbadge { border-radius: 20px; padding: 5px 12px; font-size: 12px; font-weight: 800; }
+  .cbadge.phishing { background: #FFEBEE; color: #C62828; }
+  .cbadge.safe { background: #E8F5E9; color: #2E7D32; }
+  .cbadge.suspicious { background: #FFF8E1; color: #F57F17; }
+  .cdate { color: #9E9E9E; font-size: 11px; flex: 1; }
+  .cdel { color: #BDBDBD; font-size: 16px; }
+  .cpreview { color: #555; font-size: 13px; line-height: 1.5; text-align: right; margin-bottom: 8px; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+  .cfooter { display: flex; justify-content: space-between; align-items: center; }
+  .cscore { color: #888; font-size: 12px; }
+  .ctap { color: #9FA8DA; font-size: 11px; }
+  .empty-hint { text-align: center; padding: 30px 20px; color: #BDBDBD; font-size: 13px; }
+</style>
+</head>
+<body>
+  <div class="status">
+    <span class="status-time">9:41</span>
+    <span class="status-icons">📶 🔋</span>
+  </div>
+  <div class="topbar">
+    <span class="clear-btn">🗑️ נקה הכל</span>
+    <div class="topbar-title">📋 היסטוריה</div>
+  </div>
+  <div class="list">
+    <div class="card">
+      <div class="card-header">
+        <span class="cbadge phishing">🚨 פישינג</span>
+        <span class="cdate">26/06/26 09:32</span>
+        <span class="cdel">✕</span>
+      </div>
+      <div class="cpreview">זכית ב-5,000₪! לחץ כאן מיד: http://bank-il-secure.xyz/prize</div>
+      <div class="cfooter"><span class="cscore">ציון: 8/100</span><span class="ctap">לחץ לפרטים ←</span></div>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <span class="cbadge suspicious">⚠️ חשוד</span>
+        <span class="cdate">25/06/26 14:17</span>
+        <span class="cdel">✕</span>
+      </div>
+      <div class="cpreview">חשבונך ב-PayPal נחסם. אמת פרטים כאן: paypal-verify-il.com</div>
+      <div class="cfooter"><span class="cscore">ציון: 41/100</span><span class="ctap">לחץ לפרטים ←</span></div>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <span class="cbadge safe">✅ בטוח</span>
+        <span class="cdate">24/06/26 11:05</span>
+        <span class="cdel">✕</span>
+      </div>
+      <div class="cpreview">שלום מוטי, הפגישה שלנו ביום שלישי ב-10:00 אושרה. נתראה!</div>
+      <div class="cfooter"><span class="cscore">ציון: 94/100</span><span class="ctap">לחץ לפרטים ←</span></div>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <span class="cbadge phishing">🚨 פישינג</span>
+        <span class="cdate">23/06/26 20:44</span>
+        <span class="cdel">✕</span>
+      </div>
+      <div class="cpreview">מספר החבילה שלך: IL928374. לחץ לאישור מיידי: dhl-il-track.xyz</div>
+      <div class="cfooter"><span class="cscore">ציון: 12/100</span><span class="ctap">לחץ לפרטים ←</span></div>
+    </div>
+  </div>
+</body>
+</html>
